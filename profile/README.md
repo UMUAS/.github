@@ -1,4 +1,4 @@
-# University of Manitoba Unmanned Aerial Systems Team
+# University of Manitoba Unmanned Aerial Systems
 The University of Manitoba Unmanned Aerial Systems (UMUAS) team is a design team made of Univeristy of Manitoba students, primarily in the engineering and computer science fields. In the team, members design drones and compete annually in the [AEAC Annual National Student Unmanned Aircraft Competition](https://www.aerialevolution.ca/annual-student-competition/).
 
 The team is divided into 3 sections:
